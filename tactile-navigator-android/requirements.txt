@@ -1,0 +1,4 @@
+kivy==2.3.0
+numpy==1.24.3
+opencv-python-headless==4.8.1.78
+pyjnius==1.6.1
